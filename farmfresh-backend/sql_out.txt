@@ -1,0 +1,6 @@
+status
+Seed data inserted successfully!
+product_count
+18
+category_count
+6

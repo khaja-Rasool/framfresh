@@ -1,0 +1,58 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< com.farmfresh:farmfresh >-----------------------
+[INFO] Building farmfresh 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/3.4.0/maven-clean-plugin-3.4.0.pom
+Progress (1): 797 BProgress (1): 1.7 kBProgress (1): 4.3 kBProgress (1): 5.5 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/3.4.0/maven-clean-plugin-3.4.0.pom (5.5 kB at 10 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-install-plugin/3.1.3/maven-install-plugin-3.1.3.pom
+Progress (1): 792 BProgress (1): 1.8 kBProgress (1): 3.7 kBProgress (1): 7.5 kBProgress (1): 8.1 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-install-plugin/3.1.3/maven-install-plugin-3.1.3.pom (8.1 kB at 92 kB/s)
+[INFO] 
+[INFO] --- clean:3.4.0:clean (default-clean) @ farmfresh ---
+[INFO] Deleting C:\Users\91868\retailstore\farmfresh-backend\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ farmfresh ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ farmfresh ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 76 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ farmfresh ---
+[INFO] skip non existing resourceDirectory C:\Users\91868\retailstore\farmfresh-backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ farmfresh ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ farmfresh ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ farmfresh ---
+[INFO] Building jar: C:\Users\91868\retailstore\farmfresh-backend\target\farmfresh-0.0.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spring-boot:3.4.0:repackage (repackage) @ farmfresh ---
+[INFO] Replacing main artifact C:\Users\91868\retailstore\farmfresh-backend\target\farmfresh-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\91868\retailstore\farmfresh-backend\target\farmfresh-0.0.1-SNAPSHOT.jar.original
+[INFO] 
+[INFO] --- install:3.1.3:install (default-install) @ farmfresh ---
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-util/1.9.18/maven-resolver-util-1.9.18.pom
+Progress (1): 830 BProgress (1): 2.1 kBProgress (1): 2.9 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-util/1.9.18/maven-resolver-util-1.9.18.pom (2.9 kB at 41 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver/1.9.18/maven-resolver-1.9.18.pom
+Progress (1): 755 BProgress (1): 1.7 kBProgress (1): 3.6 kBProgress (1): 8.3 kBProgress (1): 10.0 kBProgress (1): 14 kB  Progress (1): 18 kBProgress (1): 20 kBProgress (1): 22 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver/1.9.18/maven-resolver-1.9.18.pom (22 kB at 360 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-api/1.9.18/maven-resolver-api-1.9.18.pom
+Progress (1): 831 BProgress (1): 2.1 kBProgress (1): 2.7 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-api/1.9.18/maven-resolver-api-1.9.18.pom (2.7 kB at 46 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-api/1.9.18/maven-resolver-api-1.9.18.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-util/1.9.18/maven-resolver-util-1.9.18.jar
+Progress (1): 0.9/157 kBProgress (1): 2.3/157 kBProgress (1): 3.6/157 kBProgress (1): 5.0/157 kBProgress (1): 6.4/157 kBProgress (1): 7.7/157 kBProgress (1): 9.1/157 kBProgress (1): 10/157 kB Progress (1): 12/157 kBProgress (1): 13/157 kBProgress (1): 15/157 kBProgress (1): 16/157 kBProgress (1): 17/157 kBProgress (1): 18/157 kBProgress (1): 20/157 kBProgress (1): 21/157 kBProgress (1): 23/157 kBProgress (1): 24/157 kBProgress (1): 25/157 kBProgress (1): 27/157 kBProgress (1): 28/157 kBProgress (1): 29/157 kBProgress (1): 31/157 kBProgress (1): 32/157 kBProgress (1): 36/157 kBProgress (1): 41/157 kBProgress (1): 45/157 kBProgress (1): 49/157 kBProgress (1): 53/157 kBProgress (1): 57/157 kBProgress (1): 62/157 kBProgress (1): 66/157 kBProgress (1): 70/157 kBProgress (1): 74/157 kBProgress (1): 79/157 kBProgress (1): 83/157 kBProgress (1): 87/157 kBProgress (1): 91/157 kBProgress (1): 96/157 kBProgress (1): 100/157 kBProgress (1): 104/157 kBProgress (1): 108/157 kBProgress (1): 112/157 kBProgress (1): 117/157 kBProgress (1): 121/157 kBProgress (1): 125/157 kBProgress (1): 129/157 kBProgress (1): 134/157 kBProgress (1): 138/157 kBProgress (1): 142/157 kBProgress (1): 146/157 kBProgress (1): 147/157 kBProgress (1): 151/157 kBProgress (1): 155/157 kBProgress (1): 157 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-api/1.9.18/maven-resolver-api-1.9.18.jar (157 kB at 1.3 MB/s)
+Progress (1): 0.9/196 kBProgress (1): 2.3/196 kBProgress (1): 3.6/196 kBProgress (1): 5.0/196 kBProgress (1): 6.4/196 kBProgress (1): 7.7/196 kBProgress (1): 9.1/196 kBProgress (1): 10/196 kB Progress (1): 12/196 kBProgress (1): 12/196 kBProgress (1): 14/196 kBProgress (1): 15/196 kBProgress (1): 16/196 kBProgress (1): 18/196 kBProgress (1): 19/196 kBProgress (1): 21/196 kBProgress (1): 22/196 kBProgress (1): 23/196 kBProgress (1): 25/196 kBProgress (1): 26/196 kBProgress (1): 27/196 kBProgress (1): 29/196 kBProgress (1): 30/196 kBProgress (1): 31/196 kBProgress (1): 33/196 kBProgress (1): 34/196 kBProgress (1): 36/196 kBProgress (1): 37/196 kBProgress (1): 38/196 kBProgress (1): 40/196 kBProgress (1): 41/196 kBProgress (1): 42/196 kBProgress (1): 44/196 kBProgress (1): 45/196 kBProgress (1): 47/196 kBProgress (1): 48/196 kBProgress (1): 49/196 kBProgress (1): 51/196 kBProgress (1): 52/196 kBProgress (1): 53/196 kBProgress (1): 55/196 kBProgress (1): 59/196 kBProgress (1): 63/196 kBProgress (1): 67/196 kBProgress (1): 72/196 kBProgress (1): 76/196 kBProgress (1): 80/196 kBProgress (1): 84/196 kBProgress (1): 89/196 kBProgress (1): 93/196 kBProgress (1): 97/196 kBProgress (1): 101/196 kBProgress (1): 105/196 kBProgress (1): 110/196 kBProgress (1): 114/196 kBProgress (1): 118/196 kBProgress (1): 122/196 kBProgress (1): 127/196 kBProgress (1): 127/196 kBProgress (1): 131/196 kBProgress (1): 135/196 kBProgress (1): 140/196 kBProgress (1): 144/196 kBProgress (1): 148/196 kBProgress (1): 152/196 kBProgress (1): 157/196 kBProgress (1): 161/196 kBProgress (1): 165/196 kBProgress (1): 169/196 kBProgress (1): 173/196 kBProgress (1): 178/196 kBProgress (1): 182/196 kBProgress (1): 186/196 kBProgress (1): 190/196 kBProgress (1): 195/196 kBProgress (1): 196 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-util/1.9.18/maven-resolver-util-1.9.18.jar (196 kB at 775 kB/s)
+[INFO] Installing C:\Users\91868\retailstore\farmfresh-backend\pom.xml to C:\Users\91868\.m2\repository\com\farmfresh\farmfresh\0.0.1-SNAPSHOT\farmfresh-0.0.1-SNAPSHOT.pom
+[INFO] Installing C:\Users\91868\retailstore\farmfresh-backend\target\farmfresh-0.0.1-SNAPSHOT.jar to C:\Users\91868\.m2\repository\com\farmfresh\farmfresh\0.0.1-SNAPSHOT\farmfresh-0.0.1-SNAPSHOT.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  16.077 s
+[INFO] Finished at: 2026-03-05T14:22:21+05:30
+[INFO] ------------------------------------------------------------------------

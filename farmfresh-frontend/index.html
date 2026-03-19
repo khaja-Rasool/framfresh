@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>FarmFresh Direct - Farm-to-Consumer Marketplace</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css?v=2.1">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center fw-bold" href="#/" onclick="navigate('home')">
+                <i class="bi bi-basket-fill me-2 fs-3"></i> FarmFresh Direct
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0" id="nav-links">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#/" onclick="navigate('home')">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#/products" onclick="navigate('products')">Shop</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#/about" onclick="navigate('about')">About Us</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center gap-3" id="auth-section">
+                    <!-- Dynamic auth logic loaded here -->
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main id="app-content" class="min-vh-100 pb-5">
+        <!-- Content injected here via JS -->
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-5 mt-auto">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3"><i class="bi bi-basket2-fill me-2 text-success"></i> FarmFresh Direct</h5>
+                    <p class="text-muted">Connecting farmers directly to consumers for the freshest produce.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#/" class="text-decoration-none text-muted hero-link"
+                                onclick="navigate('home')">Home</a></li>
+                        <li><a href="#/products" class="text-decoration-none text-muted hero-link"
+                                onclick="navigate('products')">Shop Products</a></li>
+                        <li><a href="#/about" class="text-decoration-none text-muted hero-link"
+                                onclick="navigate('about')">Our Story</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">Contact Us</h5>
+                    <ul class="list-unstyled text-muted">
+                        <li><i class="bi bi-geo-alt me-2"></i> 123 Farm Road, Green Valley, CA 90210</li>
+                        <li><i class="bi bi-envelope me-2"></i> support@farmfresh.com</li>
+                        <li><i class="bi bi-phone me-2"></i> +1 (555) 123-4567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-top border-secondary mt-4 pt-3 text-center text-muted">
+                &copy; 2026 FarmFresh Direct. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Background Animation Canvas -->
+    <canvas id="bg-animation"
+        style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; object-fit: cover; opacity: 0; transition: opacity 1s ease;"></canvas>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- App Logic -->
+    <script src="animation.js"></script>
+    <script src="app.js?v=7.7"></script>
+</body>
+
+</html>
